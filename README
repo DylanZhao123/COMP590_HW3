@@ -1,0 +1,4 @@
+Implements two Erlang programs that process user input and perform various computations. The first program (p1) handles a single number input and computes results based on whether the number is negative, zero, positive, or a multiple of 7. The second program (p2) extends this functionality with a tail-recursive loop that continues processing numbers until the user enters 0. Both programs use pattern matching and guard clauses to handle different input cases appropriately.
+
+Team members: Qianlin Cui, Dylan Zhao
+
